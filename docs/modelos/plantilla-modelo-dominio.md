@@ -39,7 +39,8 @@ Pendiente. Imagen prevista: `clases-dominio-gestion-datos-salud.png`. Fuente pri
 
 ### 3.5 Gestión de publicaciones de salud
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-publicaciones-salud.png`. Fuente principal: acta §6 y acuerdos del apartado 9.
+![Gestión de usuarios](imagenes/clases-dominio-gestion-publicaciones-salud.png)
+Fuente principal: acta §6 y acuerdos del apartado 9.
 
 ### 3.6 Moderación de contenidos
 
@@ -47,11 +48,13 @@ Pendiente. Imagen prevista: `clases-dominio-moderacion-contenidos.png`. Fuente p
 
 ### 3.7 Guía interactiva
 
-Pendiente. Imagen prevista: `clases-dominio-guia-interactiva.png`. Fuente principal: acta §8 y acuerdos del apartado 9.
+![Gestión de usuarios](imagenes/clases-dominio-guia-iterativa.png)
+Fuente principal: acta §8 y acuerdos del apartado 9.
 
 ### 3.8 Organización en paquetes
 
-Pendiente. Imagen prevista: `paquetes-dominio.png`. Paquete raíz: `Dominio`. Paquetes funcionales: `01 Usuarios`, `02 Recetas`, `03 Foro`, `04 Datos de Salud`, `05 Publicaciones de Salud`, `06 Moderación de Contenidos`, `07 Guía Interactiva`.
+![Gestión de usuarios](imagenes/paquetes-dominio.png)
+Paquete raíz: `Dominio`. Paquetes funcionales: `01 Usuarios`, `02 Recetas`, `03 Foro`, `04 Datos de Salud`, `05 Publicaciones de Salud`, `06 Moderación de Contenidos`, `07 Guía Interactiva`.
 
 Incluye las clases que ayuden a explicar la organización. Por cada dependencia, indica qué clase referenciada la justifica y cuál es su paquete de origen. Conserva el carácter parcial del trabajo si todavía faltan áreas.
 
